@@ -88,19 +88,6 @@
 
 <br>
 
-<h2 align="center">🧠 Além do código</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Filosofia-Hegel-8B5CF6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Literatura-Dostoi%C3%A9vski%20%C2%B7%20Kafka%20%C2%B7%20Orwell-B45309?style=for-the-badge" />
-  <br>
-  <img src="https://img.shields.io/badge/Rock%20%26%20Metal-Megadeth%20%C2%B7%20Angra%20%C2%B7%20Soundgarden-DC2626?style=for-the-badge&logo=spotify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Guitarra-Aprendendo-F59E0B?style=for-the-badge" />
-  <br>
-  <img src="https://img.shields.io/badge/Muscula%C3%A7%C3%A3o-Heavy%20Duty-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Finan%C3%A7as-Renda%20Fixa%20%C2%B7%20Juros%20Compostos-16A34A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/League%20of%20Legends-Gangplank-0AC8B9?style=for-the-badge&logo=leagueoflegends&logoColor=white" />
-</p>
 
 <br>
 
