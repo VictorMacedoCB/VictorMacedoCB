@@ -104,9 +104,7 @@
   <img src="https://streak-stats.demolab.com?user=VictorMacedoCB&theme=tokyonight&hide_border=true&background=0D1117" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VictorMacedoCB&theme=tokyo-night&hide_border=true&bg_color=0D1117&area=true" />
-</p>
+
 
 <!-- Cobra: precisa do workflow .github/workflows/snake.yml rodado uma vez -->
 <p align="center">
