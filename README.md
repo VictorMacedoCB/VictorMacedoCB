@@ -31,7 +31,6 @@
   <br>
   📊 De olho em <strong>análise de dados</strong> como próximo passo.
   <br>
-  📚 Fora do código: literatura, filosofia, rock/metal, guitarra e treino pesado.
 </p>
 
 <br>
