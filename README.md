@@ -90,14 +90,6 @@
 
 <br>
 
-<h2 align="center">📚 Atualmente</h2>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Estudando-Backend%20com%20TypeScript-3178C6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Estudando-Testes%20automatizados-6E9F18?style=flat-square" />
-  <img src="https://img.shields.io/badge/Lendo-Hegel%20%C2%B7%20A%20Raz%C3%A3o%20na%20Hist%C3%B3ria-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/Praticando-Guitarra%20el%C3%A9trica-F59E0B?style=flat-square" />
-</p>
 
 <br>
 
